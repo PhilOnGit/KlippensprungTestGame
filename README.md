@@ -7,7 +7,7 @@ Ein kleines 3D-Freeride-Spiel mit Ski und Snowboard für Handy und PC. Ein Spaß
 - **Android:** im Startmenü „Vollbild“ oder „Als App“ antippen.
 - **iPhone:** in Safari „Teilen“, dann „Zum Home-Bildschirm“.
 
-Version 0.30 Test 11. Hier liegt nur das fertige Spiel, die Dateien werden automatisch erzeugt.
+Version 0.30 Test 14.2. Hier liegt nur das fertige Spiel, die Dateien werden automatisch erzeugt.
 
 ## Quellen
 
